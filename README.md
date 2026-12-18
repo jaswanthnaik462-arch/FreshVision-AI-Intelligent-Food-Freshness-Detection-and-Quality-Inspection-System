@@ -1,0 +1,2 @@
+# FreshVision-AI-Intelligent-Food-Freshness-Detection-and-Quality-Inspection-System
+FreshVision AI (as a project/concept) is an intelligent food freshness detection and quality inspection framework that  [Highlight start] combines computer vision, deep learning, and—in hybrid builds—IoT sensing to grade produce, packaged goods, or liquids as fresh, at-risk, or spoiled [Highlight end] . Because there isn't a single standarard
